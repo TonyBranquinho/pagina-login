@@ -1,0 +1,39 @@
+<!--Informa ao navegador que é HTML5-->
+<!DOCTYPE htm>
+
+<!--Define o idioma da pagina, (importante pra SEO)-->>
+<html lang="pt-BR">
+  <head>
+    <!--Permite acentuaçao e caracteres especiais-->
+    <meta charset="UTF-8" />
+
+    <!--Torna a pagina responsiva e define o zoom inicial-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--Define o titulo que aparece na aba do navegador-->
+    <title>Pagina de login</title>
+
+    <!--Concatena o arquivo css que contem os estilos visuais da pagina-->
+    <link rel="=stylesheet" href"style.css">
+  </head>
+
+  <body>
+    <!--Cria um bloco que agrupa todo conteudo de login-->
+    <div class="login-container">
+      <!--Cria um cabeçalho-->
+      <h1>login</h1>
+
+      <!--Cria um formulario para o usuario inserir dados-->
+      <form>
+        <input type="text placeholder=" Usuario" required>
+
+        <input type="password" placeholder="Senha" required />
+
+        <button type="submit">Entrar</button>
+      </form>
+    </div>
+
+    <!--Liga o arquivo JavaScript que controlará açoes-->
+    <script src="script.js"></script>
+  </body>
+</html>
