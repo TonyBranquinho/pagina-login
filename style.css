@@ -1,0 +1,29 @@
+/* 1. Reset/Normalize basico (conjunto de regras que zera ou padroniza estilos padrao dos navegadores) */
+* {
+    box-sizing: border-box; /* inclui padding e border no tamanho total */
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. Corpo da pagina: cor de fundo, fonte e centralização basica */
+body {       /* body é um elemento HTML (tag nativa) */
+    min-height: 100vh;             /* garante 100% da altura da tela */
+    display: flex;                 /* usar flex para centralizar facilmente */
+    align-items: center;           /* centraliza verticalmente */
+    justify-content: center;       /* centraliza horizontalmente */
+    background-color: #f5f7fb;   /* cor de fundo neutra */
+    font-family: Inter, Arial, sans-serif; /* fonte legivel */
+    -webkit-font-smoothing: antialiased;   /* deixa as letras mais "suaves" visualemnte */
+}
+
+/* 3. Container do login: card centralizado com sombra e espaçamento */
+.loggin-container {  /* classe customizada */
+    width: 360px;                /* largura fixa confortavel para login */
+    max-width: calc(100% -32px); /* garante margem em telas muito pequenas */
+    background: #ffffff;       /* fundo do card */
+    padding: 28px;               /* espaçamento interno */
+    border-radius: 10px;         /* cantos arredondados */
+    box-shadow: 0 8px 24px rgba(16, 24, 40, 0.08); /* sombra suave */
+}
+
+/* 4. Título do card */
